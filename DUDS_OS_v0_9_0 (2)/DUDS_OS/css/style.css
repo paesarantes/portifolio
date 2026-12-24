@@ -114,3 +114,8 @@ body{font-family:"Segoe UI","Frutiger Linotype",Frutiger,"Trebuchet MS",sans-ser
 .music-cover img{position:relative}
 .music{max-height:calc(100% - 330px);overflow-y:auto}
 @media(min-width:900px) and (max-width:1400px){.desktop-icons{display:flex;flex-wrap:wrap;justify-content:center;left:calc((100% - 320px)/2);max-width:calc(100% - 350px)}}
+/* player do YouTube */
+.music{top:262px;max-height:calc(100% - 270px)}
+.music-embed iframe{height:200px}
+.music-info{min-width:0}.music-info strong{font-size:14px;line-height:1.25;max-height:36px;overflow:hidden}
+.music-skip{display:flex;justify-content:center;margin-top:6px}.music-skip .glossy{font-size:11px;margin:0 3px}
