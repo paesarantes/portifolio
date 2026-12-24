@@ -23,9 +23,16 @@
       <button class="desktop-icon" data-window="skills"><img src="assets/icons/skills.png" alt="" width="56" height="56"><span>Habilidades</span></button>
       <button class="desktop-icon" data-window="links"><img src="assets/icons/links.png" alt="" width="56" height="56"><span>Internet</span></button>
       <button class="desktop-icon" data-window="readme"><img src="assets/icons/readme.png" alt="" width="56" height="56"><span>LEIA-ME.txt</span></button>
-    <button class="desktop-icon" data-window="career"><img src="assets/icons/career.png" alt="" width="56" height="56"><span>Trajetória</span></button><button class="desktop-icon" data-window="contact"><img src="assets/icons/contact.png" alt="" width="56" height="56"><span>Contato</span></button><button class="desktop-icon" data-window="settings"><img src="assets/icons/settings.png" alt="" width="56" height="56"><span>Configurações</span></button></section>
+    <button class="desktop-icon" data-window="career"><img src="assets/icons/career.png" alt="" width="56" height="56"><span>Trajetória</span></button><button class="desktop-icon" data-window="contact"><img src="assets/icons/contact.png" alt="" width="56" height="56"><span>Contato</span></button><button class="desktop-icon" data-window="settings"><img src="assets/icons/settings.png" alt="" width="56" height="56"><span>Configurações</span></button><button class="desktop-icon" data-music><img src="assets/icons/music.png" alt="" width="66" height="66"><span>Música</span></button></section>
 
-    <aside class="desktop-widget">
+    <div class="music" id="music" aria-label="Música">
+<div class="music-bar"><span>♥ música ♫</span><div><button type="button" data-m="min" aria-label="Minimizar música">_</button><button type="button" data-m="close" aria-label="Fechar música">×</button></div></div>
+<div class="music-body"><div class="music-card">
+<div class="music-cover"><img src="https://mosaic.scdn.co/640/ab67616d00001e02d7e84dc101e4f07aa6ff7c13ab67616d00001e02e1ecd59ea5b177bc8a3e46ffab67616d00001e02e46c8fdfd7855ffae0693a64ab67616d00001e02efc6988972cb04105f002cd4" alt="" onerror="this.remove()"></div>
+<div class="music-info"><strong>portifólio</strong><span>playlist de Eduardo Paes</span><span>toca no Spotify · <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">privacidade</a></span><i class="music-eq" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i></div>
+<button type="button" class="music-play" aria-label="Tocar playlist">▶</button></div>
+<div class="music-embed" hidden><div id="spotify-player"></div></div></div></div>
+<aside class="desktop-widget">
       <div class="widget-top"><span>OCEAN DESKTOP</span><span class="widget-live">● LIVE</span></div>
       <div class="widget-main">Olá, visitante<span class="wave-emoji">✧</span></div>
       <p>Você está explorando o universo digital de Duds.</p>
@@ -78,10 +85,11 @@
 </section>
 
     <footer class="taskbar"><button class="start-button" id="start-button" aria-expanded="false" aria-controls="start-menu"><span>✦</span> iniciar</button><div class="taskbar-apps" id="taskbar-apps"></div><div class="tray"><span class="tray-status">◉</span><button id="sound-toggle" type="button">🔇</button><span id="clock">00:00</span></div></footer>
-    <nav class="start-menu" id="start-menu" hidden><div class="start-user"><span class="user-avatar">D</span><div><strong>Duds</strong><small>Personal desktop · online</small></div></div><div class="menu-label">APLICATIVOS</div><button data-window="about"><img src="assets/icons/about.png" alt="" width="26" height="26"> Meu computador</button><button data-window="projects"><img src="assets/icons/projects.png" alt="" width="26" height="26"> Meus projetos</button><button data-window="skills"><img src="assets/icons/skills.png" alt="" width="26" height="26"> Habilidades</button><button data-window="links"><img src="assets/icons/links.png" alt="" width="26" height="26"> Internet</button><button data-window="readme"><img src="assets/icons/readme.png" alt="" width="26" height="26"> LEIA-ME.txt</button><button data-window="career"><img src="assets/icons/career.png" alt="" width="26" height="26"> Trajetória</button><button data-window="contact"><img src="assets/icons/contact.png" alt="" width="26" height="26"> Contato</button><button data-window="settings"><img src="assets/icons/settings.png" alt="" width="26" height="26"> Configurações</button><div class="start-footer">DUDS.OS · PERSONAL EDITION</div></nav>
+    <nav class="start-menu" id="start-menu" hidden><div class="start-user"><span class="user-avatar">D</span><div><strong>Duds</strong><small>Personal desktop · online</small></div></div><div class="menu-label">APLICATIVOS</div><button data-window="about"><img src="assets/icons/about.png" alt="" width="26" height="26"> Meu computador</button><button data-window="projects"><img src="assets/icons/projects.png" alt="" width="26" height="26"> Meus projetos</button><button data-window="skills"><img src="assets/icons/skills.png" alt="" width="26" height="26"> Habilidades</button><button data-window="links"><img src="assets/icons/links.png" alt="" width="26" height="26"> Internet</button><button data-window="readme"><img src="assets/icons/readme.png" alt="" width="26" height="26"> LEIA-ME.txt</button><button data-window="career"><img src="assets/icons/career.png" alt="" width="26" height="26"> Trajetória</button><button data-window="contact"><img src="assets/icons/contact.png" alt="" width="26" height="26"> Contato</button><button data-window="settings"><img src="assets/icons/settings.png" alt="" width="26" height="26"> Configurações</button><button data-music><img src="assets/icons/music.png" alt="" width="26" height="26"> Música</button><div class="start-footer">DUDS.OS · PERSONAL EDITION</div></nav>
   </main>
   <script src="js/content.js"></script>
   <script src="js/sounds.js"></script>
+  <script src="js/music.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
