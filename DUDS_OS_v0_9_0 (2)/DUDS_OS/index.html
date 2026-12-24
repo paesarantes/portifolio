@@ -7,6 +7,7 @@
   <meta name="description" content="DUDS.OS — portfólio interativo de Duds, estudante de Análise e Desenvolvimento de Sistemas.">
   <title>DUDS.OS — personal desktop</title>
   <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intro.css">
 </head>
 <body>
   <main class="desktop" id="desktop">
@@ -26,11 +27,12 @@
     <button class="desktop-icon" data-window="career"><img src="assets/icons/career.png" alt="" width="56" height="56"><span>Trajetória</span></button><button class="desktop-icon" data-window="contact"><img src="assets/icons/contact.png" alt="" width="56" height="56"><span>Contato</span></button><button class="desktop-icon" data-window="settings"><img src="assets/icons/settings.png" alt="" width="56" height="56"><span>Configurações</span></button><button class="desktop-icon" data-music><img src="assets/icons/music.png" alt="" width="66" height="66"><span>Música</span></button></section>
 
     <div class="music" id="music" aria-label="Música">
-<div class="music-bar"><span>♥ música ♫</span><div><button type="button" data-m="min" aria-label="Minimizar música">_</button><button type="button" data-m="close" aria-label="Fechar música">×</button></div></div>
+<div class="music-bar"><span>♫ Now Playing</span><div><button type="button" data-m="min" aria-label="Minimizar música">_</button><button type="button" data-m="close" aria-label="Fechar música">×</button></div></div>
 <div class="music-body"><div class="music-card">
 <div class="music-cover"><img src="assets/icons/music.png" alt=""></div>
 <div class="music-info"><strong id="music-title">portifolio</strong><span id="music-author">playlist de Duds · YouTube</span></div>
 <div class="music-controls"><button type="button" data-a="shuffle" aria-label="Aleatório" aria-pressed="false">⇄</button><button type="button" data-a="prev" aria-label="Anterior">⏮︎</button><button type="button" class="music-play" aria-label="Tocar playlist">▶</button><button type="button" data-a="next" aria-label="Próxima">⏭︎</button><button type="button" data-a="loop" aria-label="Repetir" aria-pressed="false">↻</button></div>
+<div class="music-time"><span id="music-now">0:00</span><span id="music-total">0:00</span></div>
 <input type="range" class="music-seek" aria-label="Posição na música" min="0" max="100" value="0">
 <label class="music-vol">🔊︎ <input type="range" aria-label="Volume" min="0" max="100" value="70"></label>
 </div>
@@ -95,5 +97,6 @@
   <script src="js/sounds.js"></script>
   <script src="js/music.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/intro.js"></script>
 </body>
 </html>
