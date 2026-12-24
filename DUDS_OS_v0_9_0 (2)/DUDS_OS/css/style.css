@@ -57,3 +57,30 @@ body{font-family:"Segoe UI","Frutiger Linotype",Frutiger,"Trebuchet MS",sans-ser
 }
 .desktop-icon img{width:66px;height:66px}
 #sound-toggle{border:0;background:none;cursor:pointer;font-size:17px;padding:4px 8px;margin-right:6px}
+
+/* Meu computador: navegador Aero */
+.ab{display:grid;gap:8px;font-size:13px;color:#1d4e6e}
+.ab a,.ab button{font:inherit;cursor:pointer;text-decoration:none}
+.ab-nav,.ab-bottom{display:flex;gap:8px;align-items:center}
+.ab-round{width:36px;height:36px;flex:none;border-radius:50%;border:2px solid #fff;color:#fff;background:linear-gradient(#8fd8ff,#2487d4 50%,#0a5fae 52%,#46b4ee);box-shadow:0 2px 6px #0b4a7a66}
+.ab-address,.ab-go{padding:6px 10px;border:1px solid #9ccbe6;border-radius:6px;background:linear-gradient(#fff,#dcf1fc);color:#1d4e6e}
+.ab-address{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.ab-tabs{display:flex;gap:4px;border-bottom:1px solid #9ccbe6}
+.ab-tabs button{flex:1;padding:6px;border:1px solid #9ccbe6;border-bottom:0;border-radius:7px 7px 0 0;background:linear-gradient(#fff,#d5edfa);color:#1d4e6e}
+.ab-tabs [aria-pressed=true]{background:#fff;font-weight:700;color:#2f8f2a}
+.ab-body{display:grid;grid-template-columns:165px 1fr;gap:12px}
+.ab aside{display:grid;justify-items:center;align-content:start;gap:4px;padding:8px;border-radius:12px;background:linear-gradient(#e3f5ff,#f6fcff)}
+.ab aside img{width:100%;height:auto;border-radius:14px;border:2px solid #fff;box-shadow:0 3px 10px #0b4a7a55}
+.ab aside strong{font-size:21px;font-weight:500}.ab aside span{color:#2f8f2a;text-align:center}
+.ab ul{list-style:none;margin:6px 0;padding:0;justify-self:start;line-height:1.9}
+.ab-social{display:flex;gap:6px}
+.ab-social a{padding:6px 9px;border-radius:20px;color:#fff;font-size:11px;background:linear-gradient(#b9e86a,#4ba83a 50%,#2585c9)}
+.ab-main{min-width:0}.ab-main h2{margin:0 0 6px;color:#2f8f2a;font-weight:500}
+.ab-banner{height:120px;border-radius:14px;background:url(../assets/wallpapers/oceano.jpg) center 48%/cover}
+.ab-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ab-card{padding:8px;border:1px solid #cde6f4;border-radius:6px}
+.ab-card b{display:inline-block;padding:0 6px;border-radius:4px;background:#e6f7da;color:#2f8f2a}
+.ab-bottom button{flex:1;padding:8px;border:1px solid #fff;border-radius:6px;color:#fff;box-shadow:0 0 0 1px #3f8fbf}
+.ab-blue{background:linear-gradient(#bfe0ff,#5aa4e6 50%,#3b86d0 52%,#7cc0f0)}
+.ab-green{background:linear-gradient(#d8f29a,#8cc83c 50%,#6dac25 52%,#a5d95a)}
+@media(max-width:649px){.ab-body,.ab-cols{grid-template-columns:1fr}.ab aside img{width:140px}}

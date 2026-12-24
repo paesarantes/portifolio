@@ -108,3 +108,12 @@ document.addEventListener('click',e=>{
 document.addEventListener('pointerover',e=>{
   const t=e.target.closest('.desktop-icon,.file,#start-menu button');
   if(t&&e.pointerType==='mouse'&&!t.contains(e.relatedTarget))Sound.hover()});
+
+// Abas e setas da janela Meu computador
+const abTabs=$$('[data-tab]');let abIndex=0;
+function abShow(i){abIndex=(i+abTabs.length)%abTabs.length;
+  abTabs.forEach((t,n)=>t.setAttribute('aria-pressed',n===abIndex));
+  $$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==abTabs[abIndex].dataset.tab);
+  $('.ab-address').value='C:\\DUDS\\Meu computador\\'+abTabs[abIndex].textContent;Sound.play('click')}
+abTabs.forEach((t,n)=>t.onclick=()=>abShow(n));
+$$('[data-step]').forEach(b=>b.onclick=()=>abShow(abIndex+Number(b.dataset.step)));
