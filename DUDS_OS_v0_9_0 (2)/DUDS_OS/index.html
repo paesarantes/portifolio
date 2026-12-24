@@ -29,9 +29,13 @@
 <div class="music-bar"><span>♥ música ♫</span><div><button type="button" data-m="min" aria-label="Minimizar música">_</button><button type="button" data-m="close" aria-label="Fechar música">×</button></div></div>
 <div class="music-body"><div class="music-card">
 <div class="music-cover"><img src="assets/icons/music.png" alt=""></div>
-<div class="music-info"><strong id="music-title">portifolio</strong><span id="music-author">playlist de Duds</span><span>toca no YouTube · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacidade</a></span><i class="music-eq" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i></div>
-<button type="button" class="music-play" aria-label="Tocar playlist">▶</button></div>
-<div class="music-embed" hidden><div id="yt-player"></div><div class="music-skip"><button type="button" class="glossy" data-skip="previousVideo">⏮ anterior</button><button type="button" class="glossy" data-skip="nextVideo">próxima ⏭</button><a class="glossy" href="https://music.youtube.com/playlist?list=PLfeJ46EnYlZ0" target="_blank" rel="noopener noreferrer">abrir</a></div></div></div></div>
+<div class="music-info"><strong id="music-title">portifolio</strong><span id="music-author">playlist de Duds · YouTube</span></div>
+<div class="music-controls"><button type="button" data-a="shuffle" aria-label="Aleatório" aria-pressed="false">⇄</button><button type="button" data-a="prev" aria-label="Anterior">⏮︎</button><button type="button" class="music-play" aria-label="Tocar playlist">▶</button><button type="button" data-a="next" aria-label="Próxima">⏭︎</button><button type="button" data-a="loop" aria-label="Repetir" aria-pressed="false">↻</button></div>
+<input type="range" class="music-seek" aria-label="Posição na música" min="0" max="100" value="0">
+<label class="music-vol">🔊︎ <input type="range" aria-label="Volume" min="0" max="100" value="70"></label>
+</div>
+<div class="music-embed" hidden><div id="yt-player"></div></div>
+<p class="music-links"><a href="https://music.youtube.com/playlist?list=PLfeJ46EnYlZ0" target="_blank" rel="noopener noreferrer">abrir no YouTube Music</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacidade</a></p></div></div>
 <aside class="desktop-widget">
       <div class="widget-top"><span>OCEAN DESKTOP</span><span class="widget-live">● LIVE</span></div>
       <div class="widget-main">Olá, visitante<span class="wave-emoji">✧</span></div>
