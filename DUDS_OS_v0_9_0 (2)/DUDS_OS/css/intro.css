@@ -1,0 +1,37 @@
+.intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:16px;overflow:auto;background:linear-gradient(#0a86e8cc,#46d9f0aa 55%,#3fbf5ecc),url(../assets/wallpapers/oceano.jpg) center/cover}
+.in-star{width:92px;height:92px;justify-self:center;filter:drop-shadow(0 6px 10px #03406e88)}
+.in-load,.in-card{display:grid;justify-items:center;gap:14px}
+.in-box{width:300px;padding:12px 16px;border:2px solid #fff;border-radius:10px;color:#14506e;font-size:18px;display:grid;gap:4px;background:linear-gradient(#fffffff2,#d9f4fde6);box-shadow:0 14px 34px #02305066}
+.in-bar{height:20px;padding:3px;border-radius:12px;border:1px solid #8ab;background:#fff}
+.in-bar i{display:block;height:100%;border-radius:8px;background:repeating-linear-gradient(90deg,#63d62b 0 12px,#fff 12px 15px);animation:fill 3s ease-out forwards}
+@keyframes fill{from{width:0}to{width:100%}}
+.in-card{width:min(360px,100%);padding:24px;border:1px solid #fff;border-radius:18px;color:#fff;text-shadow:0 1px 4px #035;background:linear-gradient(#ffffff66,#4fe0f04d 50%,#1b9fd859);backdrop-filter:blur(14px);box-shadow:0 20px 50px #02305077,inset 0 0 22px #ffffffaa}
+.in-card h1{margin:0;font-size:30px}
+.in-orbit{display:flex;gap:8px}.in-orbit img{width:44px;height:44px}
+.in-card label{width:100%;font-size:13px}
+.in-user{display:block;min-height:42px;margin-top:4px;padding:10px 14px;font-size:17px;border-radius:10px;border:2px solid #dffcff;background:#ffffff40;box-shadow:0 0 12px #8ff6ff}
+.in-user::after{content:"|";animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.in-enter{width:100%;padding:11px;border-radius:30px;border:2px solid #fff;cursor:pointer;color:#fff;font:700 19px inherit;font-size:19px;background:linear-gradient(#6fe0ee,#1592b0 48%,#0b6f8e 52%,#2fc0d4);box-shadow:0 0 16px #9ff8ff}
+.in-card .in-sound{width:auto}
+.in-note{position:absolute;z-index:8;left:max(16px,28%);top:110px;width:min(420px,calc(100% - 32px));padding:0 6px 6px;border:1px solid #fff;border-radius:14px;background:linear-gradient(135deg,#e9fdffee,#7ccbe8dd);box-shadow:0 0 0 1px #0b5f8f99,0 16px 36px #022b4a66}
+.in-note div{display:flex;justify-content:space-between;align-items:center;padding:6px 2px;color:#063b5b;font-weight:700}
+.in-note button{width:28px;height:24px;border:1px solid #fff;border-radius:6px;cursor:pointer;color:#fff;background:linear-gradient(#ffd0c4,#c92f1d)}
+.in-note p{margin:0;min-height:190px;padding:14px;border-radius:8px;white-space:pre-wrap;font:14px/1.6 "Space Mono",monospace;color:#063b5b;background:#fbfeff}
+/* "Olá, visitante" e música só aparecem depois das boas-vindas */
+.desktop-widget,.music{transition:opacity .7s,translate .7s}
+.intro-on :is(.desktop-widget,.music){opacity:0;translate:0 16px;pointer-events:none}
+
+/* Player "Now Playing" */
+.music{width:310px;max-height:none;overflow:visible}
+.music-body{max-height:272px;overflow-y:auto;scrollbar-width:thin;border-radius:10px}
+.music-card{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;min-height:272px;color:#fff;text-shadow:0 1px 4px #023;background:linear-gradient(#bff2ffaa,#1f9fd8cc 35%,#0a6ab5dd 75%,#2aa6a0cc)}
+.music-time{order:1;width:100%;display:flex;justify-content:space-between;font-size:12px}
+.music-seek{order:2}
+.music-cover{order:3;width:46px;height:46px}
+.music-info{order:4;width:100%;justify-items:center;text-align:center}.music-info strong{font-size:18px}
+.music-controls{order:5;width:100%}
+.music-controls [data-a]{color:#fff}
+.music-controls .music-play{width:56px;height:56px;color:#fff;font-size:19px;background:linear-gradient(#bfe6ff,#3b8fe0 48%,#0a56b0 52%,#4fb8f0)}
+.music-vol{order:6;width:100%;justify-content:center}
+.music-embed{margin-top:6px}
