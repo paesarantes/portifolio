@@ -119,3 +119,20 @@ body{font-family:"Segoe UI","Frutiger Linotype",Frutiger,"Trebuchet MS",sans-ser
 .music-embed iframe{height:200px}
 .music-info{min-width:0}.music-info strong{font-size:14px;line-height:1.25;max-height:36px;overflow:hidden}
 .music-skip{display:flex;justify-content:center;margin-top:6px}.music-skip .glossy{font-size:11px;margin:0 3px}
+
+/* barra de controles Aero */
+.music-bar{cursor:grab;touch-action:none;user-select:none}
+.music-card{grid-template-columns:52px 1fr;gap:6px 8px;padding:10px;color:#063b5b;background:linear-gradient(#f4fdfff0,#c4e6f8e6 50%,#b4dcf4e6 52%,#dcf6e4f0)}
+.music-cover{width:52px;height:52px;border-radius:10px}.music-cover::before,.music-cover img{border-radius:8px}
+.playing .music-cover{animation:none;box-shadow:0 0 12px #8dff70}
+.music-info{text-shadow:0 1px 0 #fff;align-content:center}
+.music-controls{position:relative;grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding:0 8px}
+.music-controls [data-a]{border:0;background:none;cursor:pointer;color:#06507a;font-size:20px;min-width:32px;height:32px}
+.music-controls [aria-pressed=true]{color:#1f9e1f;text-shadow:0 0 8px #8dff70}
+.music-controls .music-play{color:#063b5b;box-shadow:0 2px 8px #0b4a7a66;background:linear-gradient(#fff,#d5f1ff 48%,#a9dcf5 52%,#e6fbff)}
+.music-controls em{left:50%;right:auto;bottom:12px;border-color:#2aa6dd}
+.music-card input[type=range]{appearance:none;height:5px;border-radius:4px;background:linear-gradient(90deg,#4fe06a,#4f8fa8)}
+.music-card input[type=range]::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:50%;border:2px solid #fff;background:#3fbfe6;box-shadow:0 1px 3px #0007}
+.music-seek{grid-column:1/-1;width:100%}
+.music-vol{grid-column:1/-1;display:flex;justify-content:flex-end;align-items:center;gap:6px;font-size:14px}.music-vol input{width:90px}
+.music-links{margin:4px 0 0;text-align:center;font-size:11px}.music-links a{color:#063b5b}
