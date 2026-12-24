@@ -27,7 +27,7 @@
         width: '100%', height: 200, host: 'https://www.youtube-nocookie.com',
         playerVars: { listType: 'playlist', list: LIST, playsinline: 1, controls: 0, rel: 0, iv_load_policy: 3, fs: 0 },
         events: {
-          onReady: () => { ready = true; player.setVolume(+volume.value); player.playVideo(); },
+          onReady: () => { ready = true; player.setVolume(+volume.value); player.playVideo(); body.scrollTo({ top: body.scrollHeight, behavior: 'smooth' }); },
           onStateChange: e => { playing(e.data === YT.PlayerState.PLAYING); info(); },
           onError: () => { playing(false); author.textContent = 'faixa indisponível: use próxima'; }
         }
@@ -60,6 +60,8 @@
   seek.oninput = () => ready && player.seekTo(player.getDuration() * seek.value / 100, true);
   volume.oninput = () => ready && player.setVolume(+volume.value);
   setInterval(() => {
+    const t = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    if (ready) { box.querySelector('#music-now').textContent = t(player.getCurrentTime()); box.querySelector('#music-total').textContent = t(player.getDuration()); }
     if (ready && document.activeElement !== seek) seek.value = 100 * player.getCurrentTime() / (player.getDuration() || 1);
   }, 500);
 

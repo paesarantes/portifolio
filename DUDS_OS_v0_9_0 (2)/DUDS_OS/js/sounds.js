@@ -22,6 +22,7 @@ const Sound = (() => {
     o.start(t); o.stop(t + length + .02);
   }
   const sounds = {
+    type: () => note(1500 + Math.random() * 500, 600, 0, .035, .09, 'square'),
     hover: () => note(900, 1500, 0, .06, .05),
     click: () => note(520, 1100, 0, .08, .18),
     open: () => { note(300, 900, 0, .16, .22); note(660, 1320, .07, .2, .14); },
